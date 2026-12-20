@@ -1,0 +1,79 @@
+:root {
+  --page: #f4f7f5;
+  --ink: #182b24;
+  --green: #17634c;
+  --border: #dfe8e2;
+}
+
+body {
+  color: var(--ink);
+  background: var(--page);
+}
+
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+}
+
+.brand {
+  color: var(--green);
+  font-size: 1.25rem;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.nav-item-link {
+  color: #485c54;
+  text-decoration: none;
+}
+
+.nav-item-link[aria-current="page"], .nav-item-link:hover {
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+.card {
+  --bs-card-border-color: var(--border);
+  --bs-card-border-radius: 1rem;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--green);
+  --bs-btn-border-color: var(--green);
+  --bs-btn-hover-bg: #104a38;
+  --bs-btn-hover-border-color: #104a38;
+  --bs-btn-active-bg: #104a38;
+  --bs-btn-active-border-color: #104a38;
+}
+
+.auth-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+}
+
+.auth-card {
+  width: min(100%, 28rem);
+}
+
+.summary-card dd {
+  margin: 0.5rem 0 0;
+  font-size: clamp(1.25rem, 2.6vw, 1.8rem);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.text-income {
+  color: var(--green);
+}
+
+.chart-panel {
+  position: relative;
+  height: 14rem;
+}
+
+.list-group-item > span {
+  overflow-wrap: anywhere;
+}
